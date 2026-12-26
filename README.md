@@ -26,18 +26,6 @@ A reproducible, Purple Team detection engineering lab moving beyond authenticati
 
 ---
 
-## ⏱️ 60-Minute Lab Breakdown
-
-| Time | Phase | Objective |
-| :--- | :--- | :--- |
-| **0–10 min** | Setup & Baseline | Install and enable `auditd`, verify active kernel auditing. |
-| **10–25 min** | Detection Engineering | Deploy custom `auditd` rules for `execve` and file-watch paths. |
-| **25–40 min** | Red Simulation | Run benign-safe T1059.004 staging and recon emulation. |
-| **40–50 min** | Blue Hunt & Verify | Query keyed events with `ausearch` / `aureport` to prove detection. |
-| **50–60 min** | Tuning & Cleanup | Evaluate false-positive noise, remove lab artifacts, restore baseline. |
-
----
-
 ## 🚀 Step-by-Step Execution
 
 ### Phase 1: Install & Baseline
