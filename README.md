@@ -6,7 +6,7 @@ A Purple Team detection engineering lab for Linux host telemetry (MITRE ATT&amp;
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-T1059.004-red)
 ![Tool](https://img.shields.io/badge/Detection-auditd%20%7C%20ausearch%20%7C%20aureport-green)
 
-A reproducible, 60-minute Purple Team detection engineering lab moving beyond authentication logs into **Linux syscall-level telemetry**. This project demonstrates deploying custom `auditd` rules, simulating safe Unix shell execution and staging behaviors, validating detections via `ausearch`/`aureport`, and documenting production noise-tuning trade-offs.
+A reproducible, Purple Team detection engineering lab moving beyond authentication logs into **Linux syscall-level telemetry**. This project demonstrates deploying custom `auditd` rules, simulating safe Unix shell execution and staging behaviors, validating detections via `ausearch`/`aureport`, and documenting production noise-tuning trade-offs.
 
 ---
 
