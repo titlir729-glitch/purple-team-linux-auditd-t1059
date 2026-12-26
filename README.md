@@ -127,13 +127,17 @@ sudo auditctl -s
 ---
 
 ## 📸 Evidence & Screenshots
+- `<img width="4096" height="3072" alt="systemctl" src="https://github.com/user-attachments/assets/01a73c99-e238-477e-9bf5-91c0639793df" />'
+ — `systemctl status auditd` and `auditctl -s` showing `enabled 1`.
+- `<img width="4096" height="3072" alt="auditctl" src="https://github.com/user-attachments/assets/6a4fc1b4-14cd-4999-95ef-355d41311356" />'
+ — Custom rule file and loaded `auditctl -l` output.
+- `<img width="4096" height="3072" alt="etc" src="https://github.com/user-attachments/assets/e6e75879-587c-4891-abf5-4fc0d9492501" />'
+ — Execution of `/tmp/purple_sim/recon_sim.sh`.
+- `<img width="1280" height="960" alt="table" src="https://github.com/user-attachments/assets/c39867ba-f88f-425d-bb50-9d0e9fa256f4" />'
+ — `aureport -k --summary` and interpreted `ausearch -i` record.
+- `<img width="1280" height="960" alt="ausearch1" src="https://github.com/user-attachments/assets/d1d2379b-18ff-425b-b81d-2b88526c8d2d" />' '<img width="1280" height="960" alt="ausearch2" src="https://github.com/user-attachments/assets/bf02b84e-b50b-4fac-9a1c-d4be7cbe8e6f" />'
 
-Create a `screenshots/` folder in this repository and add your lab captures:
-- `01-auditd-baseline.png` — `systemctl status auditd` and `auditctl -s` showing `enabled 1`.
-- `02-auditd-rules.png` — Custom rule file and loaded `auditctl -l` output.
-- `03-red-simulation.png` — Execution of `/tmp/purple_sim/recon_sim.sh`.
-- `04-blue-detection.png` — `aureport -k --summary` and interpreted `ausearch -i` record.
-- `05-cleanup-summary.png` — Before/after triage comparison and verified rule cleanup.
+ — Before/after triage comparison and verified rule cleanup.
 
 ---
 
