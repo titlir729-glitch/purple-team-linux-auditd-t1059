@@ -1,5 +1,5 @@
 # purple-team-linux-auditd-t1059
-A 60-minute Purple Team detection engineering lab for Linux host telemetry (MITRE ATT&amp;CK T1059.004) using custom auditd rules, safe adversary emulation, ausearch/aureport hunting, and false-positive tuning.
+A Purple Team detection engineering lab for Linux host telemetry (MITRE ATT&amp;CK T1059.004) using custom auditd rules, safe adversary emulation, ausearch/aureport hunting, and false-positive tuning.
 # Purple Team Linux Host Telemetry Lab (MITRE ATT&CK T1059.004)
 
 ![Platform](https://img.shields.io/badge/Platform-Ubuntu%20%2F%20Debian%20Linux-blue)
